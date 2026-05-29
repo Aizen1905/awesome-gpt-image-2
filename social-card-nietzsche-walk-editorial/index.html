@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="ink-classic">
+<head>
+  <meta charset="utf-8">
+  <title>散步时的思想 · 尼采 · 杂志风小红书图文</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <style>
+    /* =========================================================
+       Editorial Magazine × E-ink — 散步时的思想 · Nietzsche
+       Theme: Ink Classic  (#f3f0e8 paper, #0a0a0b ink)
+       ========================================================= */
+
+    /* ---------- 1. Theme: Ink Classic ---------- */
+    :root,
+    [data-theme="ink-classic"] {
+      --paper:     #f3f0e8;
+      --paper-2:   #ebe6da;
+      --ink:       #0a0a0b;
+      --muted:     #68625a;
+      --line:      rgba(10,10,11,.22);
+      --accent:    #111111;
+      --accent-soft: #d8d2c6;
+      --ink-rgb:   10,10,11;
+      --paper-rgb: 243,240,232;
+      --accent-rgb:17,17,17;
+    }
+
+    /* ---------- 2. Typography ---------- */
+    :root {
+      --serif-zh: "Noto Serif SC", "Songti SC", "STSong", serif;
+      --serif-en: "Playfair Display", "Noto Serif SC", serif;
+      --sans-zh:  "Noto Sans SC", -apple-system, "PingFang SC", sans-serif;
+      --sans-en:  "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --mono:     "IBM Plex Mono", ui-monospace, "SF Mono", Consolas, monospace;
+    }
+
+    /* ---------- 3. Reset & sheet ---------- */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: #1a1a1a;
+      font-family: var(--sans-zh);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      padding: 64px 32px;
+    }
+    .sheet {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 48px;
+    }
+
+    /* ---------- 4. Poster boards ---------- */
+    .poster {
+      position: relative;
+      background: var(--paper);
+      color: var(--ink);
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .poster.xhs { width: 1080px; height: 1440px; }
+    .poster figure { margin: 0; }
+    .poster.xhs .content { padding: 96px 88px 108px; }
+    .content { position: relative; width: 100%; height: 100%; z-index: 2; }
+
+    /* ---------- 5. Background layers ---------- */
+    .mag-bg {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%;
+      z-index: 0; pointer-events: none;
+    }
+    .grain {
+      position: absolute; inset: 0; z-index: 1; pointer-events: none;
+      opacity: .32; mix-blend-mode: multiply;
+      background-image: radial-gradient(rgba(0,0,0,.048) 1px, transparent 1px);
+      background-size: 3px 3px;
+    }
+    .paper-wash {
+      position: absolute; inset: 0; z-index: 1; pointer-events: none;
+      background:
+        radial-gradient(ellipse 70% 42% at 18% 14%, rgba(var(--ink-rgb),.055), transparent 62%),
+        radial-gradient(ellipse 60% 50% at 84% 86%, rgba(var(--accent-rgb),.040), transparent 58%),
+        linear-gradient(180deg, rgba(var(--ink-rgb),.012), rgba(var(--ink-rgb),.048) 55%, rgba(var(--ink-rgb),.078));
+    }
+    /* Stronger wash for hero / cover pages */
+    .poster.hero .paper-wash {
+      background:
+        radial-gradient(ellipse 80% 55% at 22% 18%, rgba(var(--ink-rgb),.10), transparent 58%),
+        radial-gradient(ellipse 70% 60% at 80% 88%, rgba(var(--accent-rgb),.07), transparent 55%),
+        linear-gradient(180deg, rgba(var(--ink-rgb),.02), rgba(var(--ink-rgb),.09) 60%, rgba(var(--ink-rgb),.12));
+    }
+
+    /* ---------- 6. Type roles (restrained — larger = lighter) ---------- */
+    .kicker {
+      font-family: var(--mono);
+      font-size: 20px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: rgba(var(--ink-rgb), .52);
+      margin: 0 0 16px;
+    }
+    .h-display {
+      font-family: var(--serif-zh);
+      font-weight: 500;
+      font-size: 124px;
+      line-height: 1.06;
+      letter-spacing: .04em;
+      margin: 0 0 24px;
+      color: var(--ink);
+    }
+    .h-xl {
+      font-family: var(--serif-zh);
+      font-weight: 500;
+      font-size: 88px;
+      line-height: 1.10;
+      letter-spacing: .03em;
+      margin: 0 0 24px;
+      color: var(--ink);
+    }
+    .h-md {
+      font-family: var(--serif-zh);
+      font-weight: 500;
+      font-size: 52px;
+      line-height: 1.18;
+      letter-spacing: .02em;
+      margin: 0 0 14px;
+      color: var(--ink);
+    }
+    .h-sub {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-weight: 400;
+      font-size: 34px;
+      line-height: 1.40;
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+    .lead {
+      font-family: var(--serif-zh);
+      font-weight: 400;
+      font-size: 28px;
+      line-height: 1.58;
+      color: rgba(var(--ink-rgb), .80);
+      margin: 0 0 20px;
+    }
+    .body {
+      font-family: var(--serif-zh);
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 1.68;
+      color: rgba(var(--ink-rgb), .78);
+      margin: 0 0 14px;
+    }
+    .meta {
+      font-family: var(--mono);
+      font-size: 18px;
+      letter-spacing: .20em;
+      text-transform: uppercase;
+      color: rgba(var(--ink-rgb), .50);
+    }
+    .pullquote {
+      font-family: var(--serif-zh);
+      font-style: italic;
+      font-weight: 500;
+      font-size: 64px;
+      line-height: 1.30;
+      color: var(--ink);
+      margin: 0 0 24px;
+      letter-spacing: .02em;
+    }
+
+    /* ---------- 7. Issue / metadata elements ---------- */
+    .issue-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-family: var(--mono);
+      font-size: 19px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+    .issue-row .dot {
+      width: 5px; height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+    .issue-strip {
+      position: absolute;
+      left: 88px; right: 88px; bottom: 52px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 32px;
+      font-family: var(--mono);
+      font-size: 18px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      padding-top: 16px;
+    }
+
+    /* ---------- 8. Layout primitives ---------- */
+    .stack  { display: flex; flex-direction: column; }
+    .row    { display: flex; flex-direction: row; }
+    .gap-1  { gap: 12px; }
+    .gap-2  { gap: 24px; }
+    .gap-3  { gap: 36px; }
+    .gap-4  { gap: 48px; }
+    .gap-5  { gap: 64px; }
+    .grow   { flex: 1; }
+    .rule   { height: 1px; background: var(--line); border: 0; margin: 20px 0; }
+    .rule-accent { height: 2px; background: var(--accent); border: 0; margin: 20px 0; width: 80px; }
+
+    /* ---------- 9. Editorial components ---------- */
+
+    /* Callout / bordered pull-quote */
+    .callout {
+      border-left: 3px solid var(--accent);
+      padding: 20px 28px;
+      font-family: var(--serif-zh);
+      font-style: italic;
+      font-size: 32px;
+      line-height: 1.42;
+      color: var(--ink);
+      background: var(--paper-2);
+    }
+    .callout .callout-src {
+      display: block;
+      margin-top: 14px;
+      font-style: normal;
+      font-family: var(--mono);
+      font-size: 18px;
+      letter-spacing: .12em;
+      color: var(--muted);
+    }
+
+    /* Tall Ledger (M08) */
+    .ledger { display: flex; flex-direction: column; }
+    .ledger-row {
+      display: grid;
+      grid-template-columns: 88px 1fr;
+      gap: 24px;
+      align-items: start;
+      padding: 30px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .ledger-row:first-child { border-top: 1px solid var(--line); }
+    .ledger-nb {
+      font-family: var(--mono);
+      font-size: 26px;
+      color: var(--accent);
+      letter-spacing: .08em;
+      padding-top: 6px;
+    }
+    .ledger-title {
+      font-family: var(--serif-zh);
+      font-weight: 500;
+      font-size: 40px;
+      letter-spacing: .02em;
+      color: var(--ink);
+      margin: 0 0 10px;
+    }
+    .ledger-note {
+      font-family: var(--serif-zh);
+      font-weight: 400;
+      font-size: 23px;
+      line-height: 1.65;
+      color: rgba(var(--ink-rgb), .70);
+      margin: 0;
+    }
+
+    /* Before / After (M15) */
+    .beforeafter {
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 28px;
+      flex: 1;
+    }
+    .ba-block {
+      padding: 28px 32px;
+      background: var(--paper-2);
+      border-left: 3px solid var(--accent);
+      display: flex;
+      flex-direction: column;
+    }
+    .ba-block.before { opacity: .65; }
+
+    /* Vertical Pipeline (M14) */
+    .pipeline-v { display: flex; flex-direction: column; gap: 0; }
+    .step {
+      display: grid;
+      grid-template-columns: 72px 1fr;
+      gap: 24px;
+      align-items: start;
+      padding: 26px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .step:first-child { border-top: 1px solid var(--line); }
+    .step:last-child  { border-bottom: 0; }
+    .step-nb {
+      font-family: var(--mono);
+      font-size: 30px;
+      color: var(--accent);
+      letter-spacing: .06em;
+      padding-top: 4px;
+    }
+    .step-title {
+      font-family: var(--serif-zh);
+      font-weight: 500;
+      font-size: 40px;
+      letter-spacing: .02em;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+    .step-desc {
+      font-family: var(--serif-zh);
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 1.65;
+      color: rgba(var(--ink-rgb), .70);
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+
+    <!-- ============================================================
+         P01 — Cover · M04 Pull Quote / Hero
+         大引言 + WebGL 墨流全展，白空即设计
+         ============================================================ -->
+    <section class="poster xhs hero" id="xhs-01">
+      <canvas class="mag-bg" data-seed="nietzsche-cover"></canvas>
+      <div class="grain"></div>
+      <div class="paper-wash"></div>
+      <div class="content stack">
+
+        <!-- Top anchor: issue row -->
+        <div class="issue-row">
+          <span>哲学 · Philosophy</span>
+          <span class="dot"></span>
+          <span>2026.05</span>
+        </div>
+
+        <!-- Kicker -->
+        <p class="kicker">散步时的思想 · Nietzsche</p>
+
+        <!-- Hero pullquote — the full Chinese quote -->
+        <p class="pullquote">
+          "所有真正伟大<br>的思想，都是在<br>思考者散步时<br>形成的。"
+        </p>
+
+        <!-- English subtitle in Playfair italic -->
+        <p class="h-sub">"All truly great thoughts are conceived while walking."</p>
+
+        <!-- Intentional whitespace — WebGL atmosphere fills this zone -->
+        <div class="grow"></div>
+
+        <!-- Bottom anchor: hairline + attribution -->
+        <hr class="rule">
+        <p class="body" style="color:var(--muted); margin-bottom:10px;">——弗里德里希·尼采（Friedrich Nietzsche）</p>
+        <p class="meta">《偶像的黄昏》· Twilight of the Idols · 1889</p>
+
+      </div>
+      <div class="issue-strip">
+        <span>哲学随笔</span>
+        <span>—</span>
+        <span>散步 · 思考 · 认知</span>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         P02 — Brain Science · M15 Before / After
+         久坐（DMN）vs 散步（ECN），上下对比
+         ============================================================ -->
+    <section class="poster xhs" id="xhs-02">
+      <canvas class="mag-bg" data-seed="nietzsche-brain"></canvas>
+      <div class="grain"></div>
+      <div class="paper-wash"></div>
+      <div class="content stack gap-3">
+
+        <div class="issue-row">
+          <span>脑科学 · Neuroscience</span>
+          <span class="dot"></span>
+          <span>Page 02</span>
+        </div>
+
+        <div>
+          <p class="kicker">Before · After · 认知状态对比</p>
+          <h2 class="h-xl">久坐 vs 散步<br>的大脑</h2>
+        </div>
+
+        <!-- Before/After grid fills all remaining height -->
+        <div class="beforeafter">
+
+          <!-- BEFORE: 久坐 / DMN — dimmed -->
+          <div class="ba-block before">
+            <p class="kicker">Before · 久坐</p>
+            <h3 class="h-md">默认模式网络</h3>
+            <p class="body">大脑陷入低效的经验循环，既有知识框架不断加深路径依赖。认知边界固化，新的连接难以产生。</p>
+            <p class="body" style="margin-bottom:0;">应激与喧嚣的信息流持续消耗判断力，深层思考无从启动。</p>
+            <div class="grow"></div>
+            <p class="meta" style="margin-top:16px;">DMN · Default Mode Network</p>
+          </div>
+
+          <!-- AFTER: 散步 / ECN — full strength -->
+          <div class="ba-block">
+            <p class="kicker">After · 散步</p>
+            <h3 class="h-md">执行控制网络</h3>
+            <p class="body">脱离压力源，进入松弛的动态状态。执行控制网络被步伐的律动激活，孤立的认知碎片开始跨越边界。</p>
+            <p class="body" style="margin-bottom:0;">认知突破，往往就发生在"离开书桌"的那一刻。</p>
+            <div class="grow"></div>
+            <p class="meta" style="margin-top:16px;">ECN · Executive Control Network</p>
+          </div>
+
+        </div>
+
+      </div>
+      <div class="issue-strip">
+        <span>Brain Science</span>
+        <span>—</span>
+        <span>认知激活机制</span>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         P03 — Decision Science · M08 Tall Ledger
+         散步的三重认知机制，序号式台账布局
+         ============================================================ -->
+    <section class="poster xhs" id="xhs-03">
+      <canvas class="mag-bg" data-seed="nietzsche-decision"></canvas>
+      <div class="grain"></div>
+      <div class="paper-wash"></div>
+      <div class="content stack gap-3">
+
+        <div class="issue-row">
+          <span>决策科学 · Decision Science</span>
+          <span class="dot"></span>
+          <span>Page 03</span>
+        </div>
+
+        <div>
+          <p class="kicker">Mechanism · 散步三论</p>
+          <h2 class="h-xl">从决策视角<br>重新理解散步</h2>
+        </div>
+
+        <!-- Tall Ledger — 3 rows -->
+        <div class="ledger">
+
+          <div class="ledger-row">
+            <span class="ledger-nb">01</span>
+            <div>
+              <p class="ledger-title">信息降噪</p>
+              <p class="ledger-note">主动屏蔽即时反馈的喧嚣，强迫大脑远离应激性信息流，为深层思维腾出带宽。平庸的决策，往往诞生于嘈杂的当下。</p>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <span class="ledger-nb">02</span>
+            <div>
+              <p class="ledger-title">拉长视角</p>
+              <p class="ledger-note">在步伐的律动中，自动将决策的时间跨度从"当下反应"延伸至"长周期走向"。用动态的身体，过滤静态思维的短视。</p>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <span class="ledger-nb">03</span>
+            <div>
+              <p class="ledger-title">情绪过滤</p>
+              <p class="ledger-note">过滤眼前的情绪噪音，看清底层的博弈走向，跳出沉没成本的应激陷阱。真正的深度思考，需要物理上的抽离。</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Concluding callout -->
+        <div class="callout">
+          散步的本质：一种主动的信息降噪机制。
+          <span class="callout-src">Decision Science · 决策科学</span>
+        </div>
+
+      </div>
+      <div class="issue-strip">
+        <span>Decision Science</span>
+        <span>—</span>
+        <span>三重认知机制</span>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         P04 — Action · M14 Vertical Pipeline
+         三步行动口令，衬线步骤流水线
+         ============================================================ -->
+    <section class="poster xhs" id="xhs-04">
+      <canvas class="mag-bg" data-seed="nietzsche-action"></canvas>
+      <div class="grain"></div>
+      <div class="paper-wash"></div>
+      <div class="content stack gap-3">
+
+        <div class="issue-row">
+          <span>行动指南 · Today</span>
+          <span class="dot"></span>
+          <span>Page 04</span>
+        </div>
+
+        <div>
+          <p class="kicker">Action · 今日行动</p>
+          <h2 class="h-xl">立刻走动</h2>
+        </div>
+
+        <!-- Trigger callout -->
+        <div class="callout">
+          当你的逻辑陷入死胡同，<br>或被琐碎的内耗所困扰时——
+          <span class="callout-src">立刻切断屏幕，站起来</span>
+        </div>
+
+        <!-- Pipeline — 3 steps -->
+        <div class="pipeline-v">
+
+          <div class="step">
+            <span class="step-nb">01</span>
+            <div>
+              <p class="step-title">切断眼前的屏幕</p>
+              <p class="step-desc">从信息流中物理脱身，停止被动接受应激性刺激。这是启动的第一个门槛。</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <span class="step-nb">02</span>
+            <div>
+              <p class="step-title">站起来，去走动</p>
+              <p class="step-desc">激活执行控制网络，让身体的动态状态将大脑从路径依赖中解锁。</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <span class="step-nb">03</span>
+            <div>
+              <p class="step-title">在步伐中重建思维</p>
+              <p class="step-desc">重新拿回对思维的主导权。让孤立的认知碎片产生跨界连接，突破在此刻发生。</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Closing pull quote — pushed to bottom by grow -->
+        <div class="grow"></div>
+        <hr class="rule">
+        <p class="lead" style="font-style:italic; color:var(--muted); margin:0;">
+          "在动态的步伐中，<br>重新拿回你对思维的主导权。"
+        </p>
+
+      </div>
+      <div class="issue-strip">
+        <span>Nietzsche · 1889</span>
+        <span>—</span>
+        <span>行动 · Action</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Magazine WebGL ink-flow background -->
+  <script src="assets/magazine-bg-webgl.js"></script>
+  <script>
+    (function () {
+      function mountAll() {
+        if (!window.MagazineBg || !window.MagazineBg.mount) return;
+        var ink    = [10, 10, 11];
+        var paper  = [243, 240, 232];
+        var accent = [17, 17, 17];
+        var strengths = {
+          'xhs-01': 0.58,   /* cover — strong atmosphere */
+          'xhs-02': 0.22,   /* content — subtle, supports text */
+          'xhs-03': 0.18,   /* dense ledger — minimal */
+          'xhs-04': 0.42    /* closing action — moderate */
+        };
+        var times = {
+          'xhs-01': 4.2, 'xhs-02': 8.7, 'xhs-03': 13.1, 'xhs-04': 17.6
+        };
+        document.querySelectorAll('canvas.mag-bg').forEach(function (c) {
+          var id = c.closest('.poster') ? c.closest('.poster').id : '';
+          window.MagazineBg.mount(c, {
+            ink: ink, paper: paper, accent: accent,
+            strength: strengths[id] || 0.28,
+            frozenTime: times[id] || 12.5
+          });
+        });
+      }
+      if (document.readyState === 'complete') mountAll();
+      else window.addEventListener('load', mountAll);
+    })();
+  </script>
+</body>
+</html>
