@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="zh-CN" data-accent="ikb">
+<head>
+  <meta charset="utf-8">
+  <title>散步时的思想 · 尼采 · 瑞士风小红书图文</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&family=Noto+Sans+SC:wght@200;300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <style>
+    /* =========================================================
+       Swiss International — Social Card
+       散步时的思想 · 尼采名言 · 4 Pages
+       Accent: IKB Blue (#002FA7)
+       ========================================================= */
+
+    /* ---------- 1. Accent palettes ---------- */
+    :root,
+    [data-accent="ikb"] {
+      --paper: #fafaf8;
+      --ink: #0a0a0a;
+      --grey-1: #f0f0ee;
+      --grey-2: #d4d4d2;
+      --grey-3: #737373;
+      --accent: #002FA7;
+      --accent-on: #ffffff;
+    }
+
+    /* ---------- 2. Typography stack ---------- */
+    :root {
+      --sans:    "Inter", "Helvetica Neue", Helvetica, "Noto Sans SC",
+                 -apple-system, "PingFang SC", "Microsoft YaHei UI", sans-serif;
+      --sans-zh: "Noto Sans SC", -apple-system, "PingFang SC",
+                 "Microsoft YaHei UI", "Inter", sans-serif;
+      --mono:    "IBM Plex Mono", ui-monospace, "SF Mono", Consolas, monospace;
+    }
+
+    /* ---------- 3. Spacing tokens ---------- */
+    :root {
+      --sp-3:   8px;
+      --sp-4:  12px;
+      --sp-5:  16px;
+      --sp-6:  24px;
+      --sp-7:  32px;
+      --sp-8:  40px;
+      --sp-9:  48px;
+      --sp-10: 64px;
+      --sp-11: 80px;
+      --sp-12: 96px;
+      --sp-13:160px;
+    }
+
+    /* ---------- 4. Reset & sheet ---------- */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: #111;
+      font-family: var(--sans);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      padding: 64px 32px;
+    }
+    .sheet {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 48px;
+    }
+
+    /* ---------- 5. Poster boards ---------- */
+    .poster {
+      position: relative;
+      background: var(--paper);
+      color: var(--ink);
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .poster.xhs    { width: 1080px; height: 1440px; }
+    .poster figure { margin: 0; }
+    .poster.xhs .content { padding: var(--sp-12) var(--sp-11); }
+    .content { position: relative; width: 100%; height: 100%; z-index: 2; }
+
+    /* Decorative cross matrix */
+    .cross-mat {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      opacity: .045;
+      background-image:
+        linear-gradient(var(--ink), var(--ink)),
+        linear-gradient(90deg, var(--ink), var(--ink));
+      background-size: 1px 14px, 14px 1px;
+      background-position: center, center;
+      background-repeat: repeat;
+    }
+    .cross-mat-light {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      opacity: .07;
+      background-image:
+        linear-gradient(rgba(250,250,248,1), rgba(250,250,248,1)),
+        linear-gradient(90deg, rgba(250,250,248,1), rgba(250,250,248,1));
+      background-size: 1px 14px, 14px 1px;
+      background-position: center, center;
+      background-repeat: repeat;
+    }
+
+    /* ---------- 6. Typography ---------- */
+    .h-hero {
+      font-family: var(--sans);
+      font-weight: 200;
+      font-size: 240px;
+      line-height: 1.02;
+      letter-spacing: -.02em;
+      margin: 0;
+      color: var(--ink);
+    }
+    .h-statement {
+      font-family: var(--sans);
+      font-weight: 200;
+      font-size: 180px;
+      line-height: 1.05;
+      letter-spacing: -.015em;
+      margin: 0;
+      color: var(--ink);
+    }
+    .h-xl {
+      font-family: var(--sans);
+      font-weight: 300;
+      font-size: 120px;
+      line-height: 1.08;
+      letter-spacing: -.01em;
+      margin: 0;
+      color: var(--ink);
+    }
+    .h-md {
+      font-family: var(--sans);
+      font-weight: 400;
+      font-size: 56px;
+      line-height: 1.18;
+      margin: 0;
+      color: var(--ink);
+    }
+    .lead {
+      font-family: var(--sans-zh);
+      font-weight: 400;
+      font-size: 30px;
+      line-height: 1.55;
+      color: var(--ink);
+      margin: 0;
+    }
+    .body {
+      font-family: var(--sans-zh);
+      font-weight: 400;
+      font-size: 26px;
+      line-height: 1.6;
+      color: var(--ink);
+      margin: 0;
+    }
+    .t-cat {
+      font-family: var(--sans);
+      font-weight: 600;
+      font-size: 22px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0;
+    }
+    .t-meta {
+      font-family: var(--mono);
+      font-weight: 500;
+      font-size: 20px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--grey-3);
+      margin: 0;
+    }
+    .num-mega {
+      font-family: var(--sans);
+      font-weight: 200;
+      font-size: 200px;
+      line-height: .92;
+      letter-spacing: -.03em;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    /* XHS board adjustments */
+    .poster.xhs .h-statement     { font-size: 124px; }
+    .poster.xhs .h-xl            { font-size: 96px; }
+    .poster.xhs .num-mega        { font-size: 128px; line-height: 1; }
+
+    /* ---------- 7. Layout primitives ---------- */
+    .stack  { display: flex; flex-direction: column; }
+    .row    { display: flex; flex-direction: row; }
+    .gap-3  { gap: var(--sp-3); }
+    .gap-4  { gap: var(--sp-4); }
+    .gap-5  { gap: var(--sp-5); }
+    .gap-6  { gap: var(--sp-6); }
+    .gap-7  { gap: var(--sp-7); }
+    .gap-8  { gap: var(--sp-8); }
+    .gap-9  { gap: var(--sp-9); }
+    .grow   { flex: 1; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-7); }
+    .hr-hairline {
+      height: 1px;
+      background: var(--grey-2);
+      border: 0;
+      margin: 0;
+    }
+    .hr-accent {
+      height: 3px;
+      background: var(--accent);
+      border: 0;
+      width: 96px;
+      margin: 0;
+    }
+
+    /* ---------- 8. Card fills ---------- */
+    .card-ink {
+      background: var(--ink);
+      color: var(--paper);
+      padding: var(--sp-8);
+    }
+    .card-ink .t-cat  { color: var(--accent); }
+    .card-ink .t-meta { color: rgba(250,250,248,.5); }
+    .card-ink .lead,
+    .card-ink .body   { color: rgba(250,250,248,.85); }
+    .card-ink .h-md   { color: var(--paper); }
+
+    .card-accent {
+      background: var(--accent);
+      color: var(--accent-on);
+      padding: var(--sp-8);
+    }
+    .card-fill {
+      background: var(--grey-1);
+      color: var(--ink);
+      padding: var(--sp-8);
+    }
+    .card-outlined {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--grey-2);
+      padding: var(--sp-8);
+    }
+
+    /* ---------- 9. Chrome-min ---------- */
+    .chrome-min {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--mono);
+      font-size: 18px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--grey-3);
+      padding-bottom: var(--sp-6);
+      border-bottom: 1px solid var(--grey-2);
+      margin-bottom: var(--sp-9);
+    }
+
+    /* ---------- 10. Stacked ledger (S11) ---------- */
+    .stacked-ledger {
+      display: flex;
+      flex-direction: column;
+    }
+    .stacked-ledger .ledger-row {
+      display: grid;
+      grid-template-columns: 200px 1fr auto;
+      gap: var(--sp-7);
+      align-items: start;
+      padding: var(--sp-8) 0;
+      border-bottom: 1px solid var(--grey-2);
+    }
+    .stacked-ledger .ledger-row:first-child { padding-top: var(--sp-7); border-top: 1px solid var(--grey-2); }
+    .stacked-ledger .ledger-row:last-child  { border-bottom: 0; }
+    .stacked-ledger .ledger-num {
+      font-family: var(--sans);
+      font-weight: 200;
+      font-size: 96px;
+      line-height: 1;
+      letter-spacing: -.02em;
+      color: var(--ink);
+      margin: 0;
+      padding-top: 4px;
+    }
+    .stacked-ledger .ledger-lbl {
+      font-family: var(--sans-zh);
+      font-weight: 500;
+      font-size: 30px;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+    .stacked-ledger .ledger-lbl .sub {
+      display: block;
+      font-weight: 400;
+      font-size: 24px;
+      color: var(--grey-3);
+      margin-top: var(--sp-4);
+      line-height: 1.5;
+    }
+    .stacked-ledger .ledger-icn {
+      width: 48px;
+      height: 48px;
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 6px;
+    }
+
+    /* ---------- 11. Hero stat bottom (S12 style) ---------- */
+    .hero-stat-bottom {
+      padding-top: var(--sp-7);
+      border-top: 1px solid var(--grey-2);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: end;
+      gap: var(--sp-7);
+      margin-top: auto;
+    }
+
+    /* ---------- 12. Two-signal grid (S02) ---------- */
+    .two-signal {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--sp-7);
+      flex: 1;
+    }
+    .signal-block {
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-5);
+      padding: var(--sp-8);
+    }
+    .signal-block .sig-label {
+      font-family: var(--mono);
+      font-weight: 600;
+      font-size: 18px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      margin: 0;
+    }
+    .signal-block .sig-title {
+      font-family: var(--sans);
+      font-weight: 200;
+      font-size: 80px;
+      line-height: 1.0;
+      letter-spacing: -.015em;
+      margin: 0;
+    }
+    .signal-block .sig-name {
+      font-family: var(--mono);
+      font-size: 20px;
+      letter-spacing: .10em;
+      text-transform: uppercase;
+      margin: 0;
+      padding: 10px 0;
+      border-top: 1px solid;
+    }
+    .signal-block .sig-point {
+      font-family: var(--sans-zh);
+      font-size: 26px;
+      line-height: 1.55;
+      margin: 0;
+    }
+    .signal-block .sig-verdict {
+      font-family: var(--sans-zh);
+      font-weight: 600;
+      font-size: 28px;
+      margin: 0;
+      margin-top: auto;
+      padding-top: var(--sp-6);
+      border-top: 2px solid;
+    }
+
+    /* Dark signal block */
+    .signal-block.dark {
+      background: var(--ink);
+      color: var(--paper);
+    }
+    .signal-block.dark .sig-label   { color: rgba(250,250,248,.45); }
+    .signal-block.dark .sig-title   { color: var(--paper); }
+    .signal-block.dark .sig-name    { color: rgba(250,250,248,.45); border-color: rgba(250,250,248,.15); }
+    .signal-block.dark .sig-point   { color: rgba(250,250,248,.75); }
+    .signal-block.dark .sig-verdict { color: rgba(250,250,248,.55); border-color: rgba(250,250,248,.15); }
+
+    /* Light signal block */
+    .signal-block.light {
+      background: var(--grey-1);
+      color: var(--ink);
+    }
+    .signal-block.light .sig-label   { color: var(--grey-3); }
+    .signal-block.light .sig-title   { color: var(--accent); }
+    .signal-block.light .sig-name    { color: var(--grey-3); border-color: var(--grey-2); }
+    .signal-block.light .sig-point   { color: var(--ink); }
+    .signal-block.light .sig-verdict { color: var(--accent); border-color: var(--grey-2); }
+
+    /* ---------- 13. Action steps (P04) ---------- */
+    .action-steps {
+      display: flex;
+      flex-direction: column;
+    }
+    .action-step {
+      display: flex;
+      flex-direction: row;
+      gap: var(--sp-7);
+      align-items: flex-start;
+      padding: var(--sp-7) 0;
+      border-bottom: 1px solid rgba(250,250,248,.14);
+    }
+    .action-step:last-child { border-bottom: 0; }
+    .action-step .step-nb {
+      font-family: var(--mono);
+      font-weight: 600;
+      font-size: 20px;
+      letter-spacing: .12em;
+      color: var(--accent);
+      min-width: 36px;
+      padding-top: 6px;
+      flex-shrink: 0;
+    }
+    .action-step .step-title {
+      font-family: var(--sans-zh);
+      font-weight: 500;
+      font-size: 38px;
+      line-height: 1.25;
+      color: var(--paper);
+      margin: 0;
+    }
+    .action-step .step-sub {
+      font-family: var(--sans-zh);
+      font-weight: 400;
+      font-size: 26px;
+      line-height: 1.55;
+      color: rgba(250,250,248,.5);
+      margin: var(--sp-3) 0 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+
+    <!-- ============================================================
+         P01 — Cover · S01 Accent Cover
+         "所有真正伟大的思想，都是在思考者散步时形成的。"
+         ============================================================ -->
+    <section class="poster xhs" id="xhs-01">
+      <div class="cross-mat"></div>
+      <div class="content stack">
+        <!-- chrome-min -->
+        <div class="chrome-min">
+          <span>Philosophy · 哲学</span>
+          <span>2026.05</span>
+        </div>
+
+        <!-- category tag -->
+        <p class="t-cat" style="margin-bottom:var(--sp-5);">Nietzsche · Quote</p>
+
+        <!-- large light-weight title -->
+        <h1 class="h-statement" style="color:var(--ink); margin-bottom:var(--sp-8);">散步时的<br>思想</h1>
+
+        <!-- Chinese quote in accent block -->
+        <div class="card-accent" style="margin-bottom:var(--sp-7);">
+          <p style="
+            font-family:var(--sans-zh);
+            font-weight:300;
+            font-size:34px;
+            line-height:1.7;
+            letter-spacing:.04em;
+            color:var(--accent-on);
+            margin:0;
+          ">"所有真正伟大的思想，<br>都是在思考者<br>散步时形成的。"</p>
+        </div>
+
+        <!-- English translation -->
+        <p class="body" style="
+          color:var(--grey-3);
+          font-style:italic;
+          letter-spacing:.01em;
+          margin-bottom:var(--sp-8);
+        ">"All truly great thoughts are conceived while walking."</p>
+
+        <!-- Context section — replaces grow spacer -->
+        <div style="
+          border-top:1px solid var(--grey-2);
+          border-bottom:1px solid var(--grey-2);
+          padding:var(--sp-7) 0;
+          margin-bottom:var(--sp-8);
+        ">
+          <p class="t-meta" style="color:var(--accent); margin-bottom:var(--sp-5);">Context · 背景</p>
+          <p class="body" style="color:var(--grey-3); line-height:1.65;">出自《偶像的黄昏》，成书于精神崩溃前一年。尼采极度厌恶被动接受既有知识的"学者"——他相信，真正的思想不在书斋中诞生，而是在身体与自然的动态对抗中，由内而外爆发的生命能量。</p>
+        </div>
+
+        <!-- accent rule + attribution -->
+        <hr class="hr-accent" style="margin-bottom:var(--sp-7);">
+        <div class="stack gap-4">
+          <p class="t-meta" style="color:var(--ink);">《偶像的黄昏》· Twilight of the Idols · 1889</p>
+          <p class="t-meta">Friedrich Nietzsche · 弗里德里希·尼采</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         P02 — Brain Science · S02 Two Signals
+         DMN（默认模式网络）vs ECN（执行控制网络）
+         ============================================================ -->
+    <section class="poster xhs" id="xhs-02">
+      <div class="cross-mat"></div>
+      <div class="content stack">
+        <!-- chrome-min -->
+        <div class="chrome-min">
+          <span>Brain Science · 脑科学</span>
+          <span>Page 02</span>
+        </div>
+
+        <!-- section title -->
+        <p class="t-cat" style="margin-bottom:var(--sp-5);">Neuroscience · 神经科学</p>
+        <h2 class="h-xl" style="margin-bottom:var(--sp-8);">大脑的<br>两种状态</h2>
+
+        <!-- two-signal comparison -->
+        <div class="two-signal" style="flex:1;">
+
+          <!-- Left: 久坐 / DMN — dark signal -->
+          <div class="signal-block dark">
+            <p class="sig-label">State A · 状态甲</p>
+            <p class="sig-title">久坐</p>
+            <p class="sig-name">DMN · Default Mode Network</p>
+            <p class="sig-point">默认模式网络主导，思维在已知经验中反复循环。</p>
+            <p class="sig-point" style="margin-top:var(--sp-5);">路径依赖加剧，认知边界固化，新的连接难以产生。</p>
+            <p class="sig-verdict">低效循环<br>路径依赖</p>
+          </div>
+
+          <!-- Right: 散步 / ECN — light signal -->
+          <div class="signal-block light">
+            <p class="sig-label">State B · 状态乙</p>
+            <p class="sig-title">散步</p>
+            <p class="sig-name">ECN · Executive Control Network</p>
+            <p class="sig-point">执行控制网络激活，脱离压力源进入松弛状态。</p>
+            <p class="sig-point" style="margin-top:var(--sp-5);">孤立的认知碎片开始跨界链接，突破在此发生。</p>
+            <p class="sig-verdict">跨界链接<br>认知突破</p>
+          </div>
+
+        </div>
+
+        <!-- bottom insight strip -->
+        <div class="row" style="
+          align-items:center;
+          justify-content:space-between;
+          padding-top:var(--sp-7);
+          border-top:1px solid var(--grey-2);
+          margin-top:var(--sp-7);
+        ">
+          <p class="lead" style="color:var(--grey-3); max-width:560px;">高手的认知突破，往往发生在"离开书桌"的那一刻。</p>
+          <p style="
+            font-family:var(--sans);
+            font-weight:200;
+            font-size:96px;
+            line-height:1;
+            letter-spacing:-.02em;
+            color:var(--accent);
+            margin:0;
+          ">2</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         P03 — Decision Science · S11 Stacked Ledger
+         散步的三重认知机制
+         ============================================================ -->
+    <section class="poster xhs" id="xhs-03">
+      <div class="cross-mat"></div>
+      <div class="content stack">
+        <!-- chrome-min -->
+        <div class="chrome-min">
+          <span>Decision Science · 决策科学</span>
+          <span>Page 03</span>
+        </div>
+
+        <!-- section title -->
+        <p class="t-cat" style="margin-bottom:var(--sp-5);">Mechanism · 三重机制</p>
+        <h2 class="h-xl" style="margin-bottom:var(--sp-8);">散步的三重<br>认知机制</h2>
+
+        <!-- stacked ledger -->
+        <div class="stacked-ledger">
+
+          <div class="ledger-row">
+            <p class="stacked-ledger__num" style="
+              font-family:var(--sans);
+              font-weight:200;
+              font-size:96px;
+              line-height:1;
+              letter-spacing:-.02em;
+              color:var(--ink);
+              margin:0;
+              padding-top:4px;
+            ">01</p>
+            <div class="ledger-lbl">
+              信息降噪
+              <span class="sub">主动屏蔽即时反馈的喧嚣，强迫大脑远离应激性信息流，为深层思维腾出带宽。</span>
+            </div>
+            <i class="ledger-icn" data-lucide="filter" width="48" height="48"></i>
+          </div>
+
+          <div class="ledger-row">
+            <p style="
+              font-family:var(--sans);
+              font-weight:200;
+              font-size:96px;
+              line-height:1;
+              letter-spacing:-.02em;
+              color:var(--ink);
+              margin:0;
+              padding-top:4px;
+            ">02</p>
+            <div class="ledger-lbl">
+              拉长视角
+              <span class="sub">在步伐的律动中，自动将决策的时间跨度从"当下反应"延伸至"长周期走向"。</span>
+            </div>
+            <i class="ledger-icn" data-lucide="clock" width="48" height="48"></i>
+          </div>
+
+          <div class="ledger-row">
+            <p style="
+              font-family:var(--sans);
+              font-weight:200;
+              font-size:96px;
+              line-height:1;
+              letter-spacing:-.02em;
+              color:var(--ink);
+              margin:0;
+              padding-top:4px;
+            ">03</p>
+            <div class="ledger-lbl">
+              情绪过滤
+              <span class="sub">过滤眼前的情绪噪音，看清底层的博弈走向，避免在喧嚣中积累沉没成本。</span>
+            </div>
+            <i class="ledger-icn" data-lucide="layers" width="48" height="48"></i>
+          </div>
+
+        </div>
+
+        <!-- hero-stat-bottom -->
+        <div class="hero-stat-bottom">
+          <div class="stack gap-4">
+            <p class="t-cat">In Total · 核心结论</p>
+            <p class="lead" style="color:var(--grey-3);">真正的深度思考，需要物理上的抽离。</p>
+          </div>
+          <p class="num-mega" style="color:var(--accent);">3</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         P04 — Action Card · Dark / Ink Background
+         今日行动指南：切断屏幕，站起来，去走动
+         ============================================================ -->
+    <section class="poster xhs" id="xhs-04" style="background:var(--ink);">
+      <div class="cross-mat-light"></div>
+      <div class="content stack">
+        <!-- chrome-min on dark -->
+        <div class="chrome-min" style="border-bottom-color:rgba(250,250,248,.15); color:rgba(250,250,248,.38);">
+          <span>Today · 今日行动</span>
+          <span>Page 04</span>
+        </div>
+
+        <!-- category tag in accent on dark -->
+        <p class="t-cat" style="color:var(--accent); margin-bottom:var(--sp-5);">Action · 行动指南</p>
+
+        <!-- large call-to-action -->
+        <h1 class="h-statement" style="color:var(--paper); margin-bottom:var(--sp-8);">立刻<br>走动</h1>
+
+        <!-- trigger condition -->
+        <div style="
+          padding:var(--sp-7) var(--sp-8);
+          border-left:3px solid var(--accent);
+          margin-bottom:var(--sp-8);
+        ">
+          <p class="lead" style="color:rgba(250,250,248,.65);">当你的逻辑陷入死胡同，<br>或者被琐碎的内耗所困扰时——</p>
+        </div>
+
+        <!-- 3 action steps -->
+        <div class="action-steps" style="flex:1;">
+
+          <div class="action-step">
+            <span class="step-nb">01</span>
+            <div>
+              <p class="step-title">切断眼前的屏幕</p>
+              <p class="step-sub">从信息流中物理脱身</p>
+            </div>
+          </div>
+
+          <div class="action-step">
+            <span class="step-nb">02</span>
+            <div>
+              <p class="step-title">站起来，去走动</p>
+              <p class="step-sub">激活执行控制网络</p>
+            </div>
+          </div>
+
+          <div class="action-step">
+            <span class="step-nb">03</span>
+            <div>
+              <p class="step-title">重新拿回主导权</p>
+              <p class="step-sub">在动态的步伐中重建思维秩序</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="grow"></div>
+
+        <!-- closing attribution -->
+        <hr style="border:0; border-top:1px solid rgba(250,250,248,.1); margin-bottom:var(--sp-6);">
+        <p class="t-meta" style="color:rgba(250,250,248,.28);">Nietzsche · Twilight of the Idols · 1889</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    if (window.lucide && typeof window.lucide.createIcons === 'function') {
+      window.lucide.createIcons();
+    }
+  </script>
+</body>
+</html>
