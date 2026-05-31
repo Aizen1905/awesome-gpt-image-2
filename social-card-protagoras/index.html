@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="ink-classic">
+<head>
+  <meta charset="utf-8">
+  <title>人是万物的尺度 · 普罗泰戈拉 · Social Card Set</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <style>
+    /* ---------- 1. Theme tokens ---------- */
+    :root,
+    [data-theme="ink-classic"] {
+      --paper:     #f3f0e8;
+      --paper-2:   #ebe6da;
+      --ink:       #0a0a0b;
+      --muted:     #68625a;
+      --line:      rgba(10,10,11,.22);
+      --accent:    #111111;
+      --accent-soft: #d8d2c6;
+      --ink-rgb: 10,10,11;
+      --paper-rgb: 243,240,232;
+      --accent-rgb: 17,17,17;
+    }
+
+    /* ---------- 2. Typography stack ---------- */
+    :root {
+      --serif-zh: "Noto Serif SC", "Songti SC", "STSong", serif;
+      --serif-en: "Playfair Display", "Noto Serif SC", serif;
+      --sans-zh: "Noto Sans SC", -apple-system, "PingFang SC", "Microsoft YaHei UI", sans-serif;
+      --sans-en: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --mono:    "IBM Plex Mono", ui-monospace, "SF Mono", Consolas, monospace;
+    }
+
+    /* ---------- 3. Reset & sheet ---------- */
+    *,*::before,*::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: #1a1a1a;
+      font-family: var(--serif-zh);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      padding: 64px 32px;
+    }
+    .sheet {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 48px;
+    }
+
+    /* ---------- 4. Poster boards ---------- */
+    .poster {
+      position: relative;
+      background: var(--paper);
+      color: var(--ink);
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .poster.xhs { width: 1080px; height: 1440px; }
+    .poster figure { margin: 0; }
+
+    .poster.xhs .content { padding: 96px 88px; }
+    .content { position: relative; width: 100%; height: 100%; z-index: 2; }
+
+    /* ---------- 5. Background layers ---------- */
+    .mag-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .grain {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      opacity: .35;
+      mix-blend-mode: multiply;
+      background-image: radial-gradient(rgba(0,0,0,.045) 1px, transparent 1px);
+      background-size: 3px 3px;
+    }
+    .paper-wash {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background:
+        linear-gradient(180deg, rgba(var(--ink-rgb),.02), rgba(var(--ink-rgb),.05) 60%, rgba(var(--ink-rgb),.08));
+    }
+
+    /* ---------- 6. Typography roles ---------- */
+    .kicker {
+      font-family: var(--mono);
+      font-size: 21px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: rgba(var(--ink-rgb), .52);
+      margin: 0 0 18px;
+    }
+    .h-display {
+      font-family: var(--serif-zh);
+      font-weight: 500;
+      font-size: 124px;
+      line-height: 1.06;
+      letter-spacing: .04em;
+      margin: 0 0 24px;
+      color: var(--ink);
+    }
+    .h-xl {
+      font-family: var(--serif-zh);
+      font-weight: 500;
+      font-size: 82px;
+      line-height: 1.12;
+      letter-spacing: .03em;
+      margin: 0 0 24px;
+      color: var(--ink);
+    }
+    .h-md {
+      font-family: var(--serif-zh);
+      font-weight: 500;
+      font-size: 52px;
+      line-height: 1.20;
+      letter-spacing: .02em;
+      margin: 0 0 14px;
+      color: var(--ink);
+    }
+    .h-sub {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-weight: 400;
+      font-size: 34px;
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+    .lead {
+      font-family: var(--serif-zh);
+      font-weight: 400;
+      font-size: 28px;
+      line-height: 1.60;
+      color: rgba(var(--ink-rgb), .80);
+      margin: 0 0 24px;
+    }
+    .body {
+      font-family: var(--serif-zh);
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 1.68;
+      color: rgba(var(--ink-rgb), .78);
+      margin: 0 0 18px;
+    }
+    .meta {
+      font-family: var(--mono);
+      font-size: 18px;
+      letter-spacing: .20em;
+      text-transform: uppercase;
+      color: rgba(var(--ink-rgb), .52);
+    }
+    .pullquote {
+      font-family: var(--serif-zh);
+      font-style: italic;
+      font-weight: 500;
+      font-size: 62px;
+      line-height: 1.30;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    /* ---------- 7. Issue label + page metadata ---------- */
+    .issue-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-family: var(--mono);
+      font-size: 20px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .issue-row .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    .issue-strip {
+      position: absolute;
+      left: 88px;
+      right: 88px;
+      bottom: 56px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 32px;
+      font-family: var(--mono);
+      font-size: 18px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+    }
+    .issue-strip span { white-space: nowrap; }
+
+    /* ---------- 8. Layout primitives ---------- */
+    .stack    { display: flex; flex-direction: column; }
+    .gap-1    { gap: 12px; }
+    .gap-2    { gap: 24px; }
+    .gap-3    { gap: 36px; }
+    .gap-4    { gap: 48px; }
+    .gap-5    { gap: 64px; }
+    .row      { display: flex; flex-direction: row; }
+    .col-2    { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+    .center   { text-align: center; }
+    .grow     { flex: 1; }
+    .rule     { height: 1px; background: var(--line); border: 0; margin: 24px 0; }
+    .rule-accent { height: 2px; background: var(--accent); border: 0; margin: 24px 0; width: 96px; }
+
+    /* ---------- 9. Editorial components ---------- */
+    .callout {
+      border-left: 3px solid var(--accent);
+      padding: 20px 28px;
+      font-family: var(--serif-zh);
+      font-style: italic;
+      font-size: 34px;
+      line-height: 1.40;
+      color: var(--ink);
+      background: var(--paper-2);
+    }
+    .callout .callout-src {
+      display: block;
+      margin-top: 14px;
+      font-style: normal;
+      font-family: var(--mono);
+      font-size: 18px;
+      letter-spacing: .12em;
+      color: var(--muted);
+    }
+
+    /* ---------- 10. Ledger (M08) ---------- */
+    .ledger { display: flex; flex-direction: column; }
+    .ledger-row {
+      display: grid;
+      grid-template-columns: 88px 1fr;
+      gap: 24px;
+      padding: 30px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .ledger-row:last-child { border-bottom: 0; }
+    .ledger-nb {
+      font-family: var(--mono);
+      font-size: 26px;
+      color: rgba(var(--ink-rgb), .40);
+      letter-spacing: .08em;
+      padding-top: 4px;
+    }
+    .ledger-title {
+      font-family: var(--serif-zh);
+      font-weight: 500;
+      font-size: 40px;
+      letter-spacing: .02em;
+      color: var(--ink);
+      margin: 0 0 10px;
+    }
+    .ledger-note {
+      font-family: var(--serif-zh);
+      font-weight: 400;
+      font-size: 22px;
+      line-height: 1.60;
+      color: rgba(var(--ink-rgb), .70);
+      margin: 0;
+    }
+
+    /* ---------- 11. Marginalia essay (M11) ---------- */
+    .marginalia {
+      display: grid;
+      grid-template-columns: 1fr 200px;
+      gap: 44px;
+      flex: 1;
+    }
+    .mg-col {
+      border-left: 1px solid var(--line);
+      padding-left: 24px;
+    }
+    .mg-col p {
+      font-family: var(--mono);
+      font-size: 18px;
+      letter-spacing: .04em;
+      line-height: 1.7;
+      color: var(--muted);
+      margin: 0 0 20px;
+    }
+    .mg-term {
+      font-family: var(--mono);
+      font-size: 17px;
+      letter-spacing: .10em;
+      text-transform: uppercase;
+      color: rgba(var(--ink-rgb), .45);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+
+    /* ---------- 12. Before/After (M15) ---------- */
+    .beforeafter {
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 28px;
+      flex: 1;
+    }
+    .ba-block {
+      padding: 32px 36px;
+      background: var(--paper-2);
+      border-left: 3px solid var(--accent);
+    }
+    .ba-block.before { opacity: .62; }
+    .ba-block .ba-kicker {
+      font-family: var(--mono);
+      font-size: 18px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: rgba(var(--ink-rgb), .45);
+      margin: 0 0 14px;
+    }
+    .ba-block .ba-title {
+      font-family: var(--serif-zh);
+      font-weight: 500;
+      font-size: 44px;
+      line-height: 1.20;
+      margin: 0 0 18px;
+      color: var(--ink);
+    }
+    .ba-block ul {
+      margin: 0;
+      padding-left: 1.4em;
+    }
+    .ba-block ul li {
+      font-family: var(--serif-zh);
+      font-size: 23px;
+      line-height: 1.65;
+      color: rgba(var(--ink-rgb), .78);
+      margin-bottom: 6px;
+    }
+
+    /* ---------- 13. Pipeline (M14) ---------- */
+    .pipeline-v { display: flex; flex-direction: column; gap: 0; }
+    .pipeline-v .step {
+      display: grid;
+      grid-template-columns: 76px 1fr;
+      gap: 28px;
+      align-items: baseline;
+      padding: 26px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .pipeline-v .step:last-child { border-bottom: 0; }
+    .step-nb {
+      font-family: var(--mono);
+      font-size: 28px;
+      color: rgba(var(--ink-rgb), .38);
+    }
+    .step-title {
+      font-family: var(--serif-zh);
+      font-weight: 500;
+      font-size: 40px;
+      letter-spacing: .02em;
+      margin: 0 0 8px;
+      color: var(--ink);
+    }
+    .step-desc {
+      font-family: var(--serif-zh);
+      font-weight: 400;
+      font-size: 23px;
+      line-height: 1.62;
+      color: rgba(var(--ink-rgb), .70);
+      margin: 0;
+    }
+
+    /* ---------- 14. Corner labels ---------- */
+    .poster .corner-tl { position: absolute; left: 88px; top: 56px; font-family: var(--mono); font-size: 18px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); z-index: 3; }
+    .poster .corner-tr { position: absolute; right: 88px; top: 56px; font-family: var(--mono); font-size: 18px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); z-index: 3; }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+
+    <!-- ============================================================
+         P01 · M04 Pull Quote Cover
+         普罗泰戈拉引言封面
+         ============================================================ -->
+    <section class="poster xhs" id="xhs-01">
+      <canvas class="mag-bg" data-seed="protagoras-cover" data-bg="ink-flow"></canvas>
+      <div class="grain"></div>
+      <div class="paper-wash"></div>
+
+      <span class="corner-tl">哲学 · Philosophy</span>
+      <span class="corner-tr">Vol. 01</span>
+
+      <div class="content stack" style="justify-content: center; gap: 0;">
+        <p class="kicker" style="margin-bottom: 48px;">公元前 490—420 · Protagoras</p>
+
+        <p class="pullquote" style="font-size: 80px; line-height: 1.22; letter-spacing: .04em; font-style: normal; margin-bottom: 36px;">
+          人是万物<br>的尺度
+        </p>
+
+        <hr class="rule" style="margin: 0 0 32px;">
+
+        <p style="font-family: var(--serif-zh); font-weight: 400; font-size: 30px; line-height: 1.72; color: rgba(var(--ink-rgb),.72); margin: 0 0 40px;">
+          是者，衡量其是；<br>非者，衡量其非。
+        </p>
+
+        <p class="h-sub" style="margin: 0 0 64px;">
+          Man is the measure of all things.
+        </p>
+
+        <div style="border-top: 1px solid var(--line); padding-top: 20px;">
+          <p class="meta">普罗泰戈拉 · Protagoras · Theaetetus</p>
+        </div>
+      </div>
+
+      <div class="issue-strip">
+        <span>认知主权 · Cognitive Sovereignty</span>
+        <span>—</span>
+        <span>5 Pages</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         P02 · M11 Marginalia Essay
+         解读：不是极端主观，而是认知主权
+         ============================================================ -->
+    <section class="poster xhs" id="xhs-02">
+      <canvas class="mag-bg" data-seed="protagoras-read" data-bg="ink-flow"></canvas>
+      <div class="grain"></div>
+      <div class="paper-wash"></div>
+
+      <div class="content stack gap-3">
+        <div>
+          <p class="kicker">解读 · Reading · 02</p>
+          <h2 class="h-xl" style="font-size: 74px; margin-bottom: 6px;">不是极端主观</h2>
+          <p class="h-sub" style="font-size: 28px;">Not Subjectivism — Sovereignty</p>
+        </div>
+
+        <hr class="rule" style="margin: 0;">
+
+        <div class="marginalia" style="flex: 1;">
+          <div class="stack gap-3">
+            <p class="body" style="margin: 0;">
+              普罗泰戈拉这句话，两千年来被最常见的误读是："每个人的想法都是正确的，没有客观真理。"
+            </p>
+            <p class="body" style="margin: 0;">
+              但他真正说的是另一件事：<strong style="font-weight: 500;">你的感知、认知与经验，才是你的世界对你显现的方式。</strong>你无法从"上帝视角"跳出自身来观察，你只能以自己为坐标原点。
+            </p>
+            <p class="body" style="margin: 0;">
+              这不是说"热是假的"——而是说，<em>感到热的那个人</em>，才是衡量热的尺度。外部世界并不为任何人单独显现，每个人所经历的，才构成了那个人的现实。
+            </p>
+            <div class="callout" style="margin-top: 8px; font-size: 28px; padding: 16px 22px;">
+              个体的认知框架，是现象得以成立的前提条件。
+            </div>
+          </div>
+
+          <div class="mg-col">
+            <p class="mg-term">现象即真实</p>
+            <p style="font-size: 16px; line-height: 1.65; color: var(--muted); font-family: var(--mono); margin: 0 0 28px;">
+              对你显现的，就是对你真实的。
+            </p>
+            <p class="mg-term" style="margin-top: 0;">个体坐标</p>
+            <p style="font-size: 16px; line-height: 1.65; color: var(--muted); font-family: var(--mono); margin: 0 0 28px;">
+              你是自己认知世界的原点。
+            </p>
+            <p class="mg-term" style="margin-top: 0;">经验优先</p>
+            <p style="font-size: 16px; line-height: 1.65; color: var(--muted); font-family: var(--mono); margin: 0;">
+              直接经验是认识的首要来源。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="issue-strip">
+        <span>哲学解读 · Philosophical Reading</span>
+        <span>—</span>
+        <span>Page 02</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         P03 · M15 Before / After
+         心理学视角：外部 vs 内部控制点
+         ============================================================ -->
+    <section class="poster xhs" id="xhs-03">
+      <canvas class="mag-bg" data-seed="protagoras-psych" data-bg="ink-flow"></canvas>
+      <div class="grain"></div>
+      <div class="paper-wash"></div>
+
+      <div class="content stack gap-3">
+        <div>
+          <p class="kicker">心理学视角 · Psychology · 03</p>
+          <h2 class="h-xl" style="font-size: 72px; margin-bottom: 6px;">谁是你世界的尺度</h2>
+          <p class="h-sub" style="font-size: 27px;">External Control vs. Internal Locus</p>
+        </div>
+
+        <div class="beforeafter" style="gap: 24px; flex: 1;">
+          <div class="ba-block before">
+            <p class="ba-kicker">外部控制点 · External Locus</p>
+            <p class="ba-title">让他人替你衡量</p>
+            <ul>
+              <li>以他人的评价决定自我价值</li>
+              <li>以社会标准选择人生目标</li>
+              <li>以环境反馈判断成功与失败</li>
+              <li>等待外部认可才敢行动</li>
+            </ul>
+          </div>
+
+          <div class="ba-block">
+            <p class="ba-kicker">内部控制点 · Internal Locus</p>
+            <p class="ba-title">你就是那把尺</p>
+            <ul>
+              <li>以自己的感受与价值观定锚</li>
+              <li>以个人标准设计人生路径</li>
+              <li>以内部结果评估决策质量</li>
+              <li>从自身坐标出发主动选择</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top: 4px;">
+          心理学研究表明，内部控制点更强的人，在压力下表现更稳定，决策失误率更低。
+          <span class="callout-src">Rotter, 1966 · Locus of Control Theory</span>
+        </div>
+      </div>
+
+      <div class="issue-strip">
+        <span>心理学 · Psychology</span>
+        <span>—</span>
+        <span>Page 03</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         P04 · M08 Tall Ledger
+         决策科学：认知边界即你的尺度
+         ============================================================ -->
+    <section class="poster xhs" id="xhs-04">
+      <canvas class="mag-bg" data-seed="protagoras-decision" data-bg="ink-flow"></canvas>
+      <div class="grain"></div>
+      <div class="paper-wash"></div>
+
+      <div class="content stack gap-3">
+        <div>
+          <p class="kicker">决策科学 · Decision Science · 04</p>
+          <h2 class="h-xl" style="font-size: 70px; margin-bottom: 6px;">认知边界即你的尺度</h2>
+          <p class="h-sub" style="font-size: 26px;">Your Cognitive Boundary = Your Measure</p>
+        </div>
+
+        <hr class="rule" style="margin: 0;">
+
+        <div class="ledger" style="flex: 1;">
+          <div class="ledger-row">
+            <div class="ledger-nb">01</div>
+            <div>
+              <p class="ledger-title">信息价值不对称</p>
+              <p class="ledger-note">同一条信息对不同人价值迥异——因为每个人的认知框架不同，所以"看见"的内容也不同。</p>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <div class="ledger-nb">02</div>
+            <div>
+              <p class="ledger-title">框架决定所见</p>
+              <p class="ledger-note">改变你用来衡量世界的框架，你所"看见"的世界就会随之改变。这是主动可控的。</p>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <div class="ledger-nb">03</div>
+            <div>
+              <p class="ledger-title">认知主权即护城河</p>
+              <p class="ledger-note">了解自己的"尺度"——偏好、认知边界、决策触发器——是无法被复制的竞争优势。</p>
+            </div>
+          </div>
+          <div class="ledger-row" style="border-bottom: 0;">
+            <div class="ledger-nb">04</div>
+            <div>
+              <p class="ledger-title">博弈优势</p>
+              <p class="ledger-note">在多方博弈中，清楚自己的尺度意味着你能更快识别对方的评价框架，做出真正属于自己的判断。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="issue-strip">
+        <span>决策科学 · Decision Science</span>
+        <span>—</span>
+        <span>Page 04</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         P05 · M14 Vertical Pipeline
+         行动指南：建立你的内部坐标
+         ============================================================ -->
+    <section class="poster xhs" id="xhs-05">
+      <canvas class="mag-bg" data-seed="protagoras-action" data-bg="ink-flow"></canvas>
+      <div class="grain"></div>
+      <div class="paper-wash"></div>
+
+      <div class="content stack gap-3">
+        <div>
+          <p class="kicker">今日行动 · Action Guide · 05</p>
+          <h2 class="h-xl" style="font-size: 72px; margin-bottom: 6px;">建立你的内部坐标</h2>
+          <p class="h-sub" style="font-size: 27px;">Activate Your Internal Measure</p>
+        </div>
+
+        <hr class="rule" style="margin: 0;">
+
+        <div class="pipeline-v" style="flex: 1;">
+          <div class="step">
+            <div class="step-nb">01</div>
+            <div>
+              <h3 class="step-title">审视评价来源</h3>
+              <p class="step-desc">列出今天影响你判断的3个来源。问自己：它们来自内部还是外部？是你的标准，还是别人的期待？</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-nb">02</div>
+            <div>
+              <h3 class="step-title">明确个人标准</h3>
+              <p class="step-desc">写下你<em>真正</em>在意的3件事，而非"应该"在意的。这3件事构成你的认知原点。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-nb">03</div>
+            <div>
+              <h3 class="step-title">主动检验结论</h3>
+              <p class="step-desc">对每个重要判断，问：这是我的衡量，还是他人的尺度？如果答案是后者，先暂停，再决策。</p>
+            </div>
+          </div>
+          <div class="step" style="border-bottom: 0;">
+            <div class="step-nb">04</div>
+            <div>
+              <h3 class="step-title">建立反馈循环</h3>
+              <p class="step-desc">以自己的标准评估每次决策结果，而非等待外部认可。复盘时只问：我做到自己的标准了吗？</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top: 8px; font-size: 26px;">
+          普罗泰戈拉说，你就是那把尺。<br>把它拿回来。
+          <span class="callout-src">Protagoras · 认知主权系列</span>
+        </div>
+      </div>
+
+      <div class="issue-strip">
+        <span>行动指南 · Action</span>
+        <span>—</span>
+        <span>End · Page 05</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Magazine WebGL background (deterministic ink-flow) -->
+  <script src="assets/magazine-bg-webgl.js"></script>
+  <script>
+    (function () {
+      var cardStrengths = {
+        'xhs-01': 0.62,
+        'xhs-02': 0.22,
+        'xhs-03': 0.20,
+        'xhs-04': 0.18,
+        'xhs-05': 0.44
+      };
+      var cardFrozen = {
+        'xhs-01': 3.8,
+        'xhs-02': 8.4,
+        'xhs-03': 13.0,
+        'xhs-04': 17.5,
+        'xhs-05': 22.1
+      };
+
+      function cssVarRgb(name, fallback) {
+        var raw = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+        if (!raw) return fallback;
+        var parts = raw.split(',').map(function (x) { return parseInt(x.trim(), 10); });
+        return parts.length === 3 && parts.every(function (n) { return !isNaN(n); }) ? parts : fallback;
+      }
+
+      function mountAll() {
+        if (!window.MagazineBg || !window.MagazineBg.mount) return;
+        var ink    = cssVarRgb('--ink-rgb',    [10, 10, 11]);
+        var paper  = cssVarRgb('--paper-rgb',  [243, 240, 232]);
+        var accent = cssVarRgb('--accent-rgb', [17, 17, 17]);
+
+        document.querySelectorAll('canvas.mag-bg').forEach(function (c) {
+          var poster = c.closest('.poster');
+          var id = poster ? poster.id : null;
+          window.MagazineBg.mount(c, {
+            ink: ink,
+            paper: paper,
+            accent: accent,
+            strength: id && cardStrengths[id] !== undefined ? cardStrengths[id] : 0.28,
+            frozenTime: id && cardFrozen[id] !== undefined ? cardFrozen[id] : 12.0
+          });
+        });
+      }
+
+      if (document.readyState === 'complete') mountAll();
+      else window.addEventListener('load', mountAll);
+    })();
+  </script>
+</body>
+</html>
